@@ -1,0 +1,98 @@
+# QuestaSim-64 vmap 10.7c Lib Mapping Utility 2018.08 Aug 18 2018
+# vmap work work 
+# Modifying modelsim.ini
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 20:39:17 on Dec 18,2026
+# vlog -reportprogress 300 -sv ./rtl/pc.sv 
+# -- Compiling module pc
+# 
+# Top level modules:
+# 	pc
+# End time: 20:39:17 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 20:39:17 on Dec 18,2026
+# vlog -reportprogress 300 -sv ./testbench/pc_interface.sv 
+# -- Compiling interface pc_interface
+# 
+# Top level modules:
+# 	--none--
+# End time: 20:39:17 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 20:39:17 on Dec 18,2026
+# vlog -reportprogress 300 -sv ./testbench/pc_pkg.sv 
+# -- Compiling package pc_pkg
+# 
+# Top level modules:
+# 	--none--
+# End time: 20:39:17 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 20:39:17 on Dec 18,2026
+# vlog -reportprogress 300 -sv ./testbench/testbench.sv 
+# -- Compiling package testbench_sv_unit
+# -- Importing package pc_pkg
+# -- Compiling module testbench
+# 
+# Top level modules:
+# 	testbench
+# End time: 20:39:17 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim work.testbench 
+# Start time: 20:39:17 on Dec 18,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.pc_interface(fast)
+# Loading work.pc_pkg(fast)
+# Loading work.testbench_sv_unit(fast)
+# Loading work.testbench(fast)
+# [5000] rst=1 | en=0 | load=0 | load_data=0 | expected_pc=0 | pc_out=0
+# [15000] rst=0 | en=1 | load=1 | load_data=10001101 | expected_pc=10001101 | pc_out=10001101
+# [25000] rst=0 | en=1 | load=1 | load_data=10010010 | expected_pc=10010010 | pc_out=10010010
+# [35000] rst=0 | en=0 | load=1 | load_data=1100100 | expected_pc=1100100 | pc_out=1100100
+# [45000] rst=0 | en=0 | load=0 | load_data=1000101 | expected_pc=1100100 | pc_out=1100100
+# [55000] rst=0 | en=0 | load=0 | load_data=10000111 | expected_pc=1100100 | pc_out=1100100
+# [65000] rst=0 | en=0 | load=1 | load_data=11011011 | expected_pc=11011011 | pc_out=11011011
+# [75000] rst=0 | en=0 | load=1 | load_data=1101101 | expected_pc=1101101 | pc_out=1101101
+# [85000] rst=0 | en=0 | load=0 | load_data=11010100 | expected_pc=1101101 | pc_out=1101101
+# [95000] rst=0 | en=1 | load=1 | load_data=1000101 | expected_pc=1000101 | pc_out=1000101
+# [105000] rst=1 | en=1 | load=1 | load_data=1100110 | expected_pc=0 | pc_out=0
+# [115000] rst=0 | en=0 | load=1 | load_data=100101 | expected_pc=100101 | pc_out=100101
+# [125000] rst=0 | en=1 | load=0 | load_data=1000001 | expected_pc=100110 | pc_out=100110
+# [135000] rst=0 | en=0 | load=0 | load_data=11000001 | expected_pc=100110 | pc_out=100110
+# [145000] rst=0 | en=0 | load=1 | load_data=11110001 | expected_pc=11110001 | pc_out=11110001
+# [155000] rst=0 | en=1 | load=1 | load_data=1000100 | expected_pc=1000100 | pc_out=1000100
+# [165000] rst=0 | en=0 | load=1 | load_data=1011010 | expected_pc=1011010 | pc_out=1011010
+# [175000] rst=0 | en=1 | load=0 | load_data=100010 | expected_pc=1011011 | pc_out=1011011
+# [185000] rst=0 | en=1 | load=0 | load_data=10000101 | expected_pc=1011100 | pc_out=1011100
+# [195000] rst=0 | en=1 | load=0 | load_data=10011100 | expected_pc=1011101 | pc_out=1011101
+# [205000] rst=1 | en=1 | load=1 | load_data=1100110 | expected_pc=0 | pc_out=0
+# [215000] rst=0 | en=0 | load=0 | load_data=11011001 | expected_pc=0 | pc_out=0
+# [225000] rst=0 | en=0 | load=0 | load_data=1001110 | expected_pc=0 | pc_out=0
+# [235000] rst=0 | en=0 | load=0 | load_data=10001000 | expected_pc=0 | pc_out=0
+# [245000] rst=0 | en=0 | load=1 | load_data=1111010 | expected_pc=1111010 | pc_out=1111010
+# [255000] rst=0 | en=0 | load=1 | load_data=100100 | expected_pc=100100 | pc_out=100100
+# [265000] rst=0 | en=1 | load=1 | load_data=1010 | expected_pc=1010 | pc_out=1010
+# [275000] rst=0 | en=0 | load=0 | load_data=11110011 | expected_pc=1010 | pc_out=1010
+# [285000] rst=0 | en=0 | load=0 | load_data=11110100 | expected_pc=1010 | pc_out=1010
+# [295000] rst=0 | en=0 | load=1 | load_data=10000001 | expected_pc=10000001 | pc_out=10000001
+# 
+# ==== SCOREBOARD REPORT====
+# 
+# Passed Transaction: 30
+# 
+# Failed Transaction: 0
+# 
+# Total Transaction: 30
+# 
+# Test Passed
+# 
+# ============== END ==============
+# ======Test Completed=====
+# ** Note: $finish    : ./testbench/testbench.sv(48)
+#    Time: 295 ns  Iteration: 5  Instance: /testbench
+# 1
+# Break at ./testbench/testbench.sv line 48
+# End time: 20:40:40 on Dec 18,2026, Elapsed time: 0:01:23
+# Errors: 0, Warnings: 0
